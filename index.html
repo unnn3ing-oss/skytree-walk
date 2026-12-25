@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>晴空塔周邊漫步</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<nav id="views"></nav>
+<p id="help"></p>
+<p id="credit">出典：<a href="https://www.mlit.go.jp/plateau/" target="_blank" rel="noopener">国土交通省 PLATEAU</a> の3D都市モデル（東京都）を加工して作成</p>
+<div id="stick" hidden><span></span></div>
+<div id="overlay">
+  <h1>晴空塔周邊漫步</h1>
+  <p id="status">載入中…</p>
+  <progress id="bar" max="1" value="0"></progress>
+  <button id="retry" hidden>重試</button>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
