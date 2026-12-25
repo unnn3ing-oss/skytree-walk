@@ -16,5 +16,6 @@
 鐵路線位：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，依 ODbL 授權使用；高架高度為推估值。
 
 建物外觀、店面與街道物件為程序生成，店名為虛構；橋頭斜坡為推估，與實景不同。
+運河上的道路橋、晴空塔裙樓的立面、廣場樓梯與天橋為示意，位置與尺寸是目測。
 
 3D 繪圖使用 [three.js](https://threejs.org/)（MIT，授權文字見 `vendor/LICENSE`）。
