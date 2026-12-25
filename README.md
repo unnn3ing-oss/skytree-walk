@@ -13,6 +13,8 @@
 [国土交通省 PLATEAU](https://www.mlit.go.jp/plateau/) の3D都市モデル（東京都）を加工して作成。
 [利用規約](https://www.mlit.go.jp/plateau/site-policy/)
 
+鐵路線位：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，依 ODbL 授權使用；高架高度為推估值。
+
 建物外觀、店面與街道物件為程序生成，店名為虛構；橋頭斜坡為推估，與實景不同。
 
 3D 繪圖使用 [three.js](https://threejs.org/)（MIT，授權文字見 `vendor/LICENSE`）。
